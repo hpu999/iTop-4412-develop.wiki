@@ -1,3 +1,4 @@
+```sh
 #/bin/bash
 
 export PATH=/usr/local/arm/4.3.2/bin:$PATH
@@ -17,3 +18,4 @@ echo yes | ./configure -opensource -embedded arm -xplatform qws/linux-arm-g++  -
 
 
 make && make install
+```
